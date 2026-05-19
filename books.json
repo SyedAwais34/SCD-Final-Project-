@@ -1,0 +1,9 @@
+[
+    {
+        "book_id": 1,
+        "book_name": "math",
+        "book_author": "ali",
+        "book_price": 100,
+        "book_quantity": 2
+    }
+]

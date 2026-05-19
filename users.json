@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Awais Imran",
+        "age": 22,
+        "email": "awais4215@gmail.com",
+        "password": "awais12@",
+        "accountNo": "&g818fc",
+        "balance": 0,
+        "borrow_book": []
+    },
+    {
+        "name": "awais",
+        "age": 20,
+        "email": "awais@gmail.com",
+        "password": "awais1234",
+        "accountNo": "7B1E8@F",
+        "balance": 1500,
+        "borrow_book": []
+    }
+]
